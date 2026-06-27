@@ -1,4 +1,4 @@
-/* --- Modern Style Tokens --- */
+
 :root {
     --brand-primary: #3b82f6; 
     --surface-card: #ffffff;
@@ -20,7 +20,6 @@ body {
     overflow-x: hidden;
 }
 
-/* --- Navigation Bar (Flexbox) --- */
 .main-navbar {
     display: flex;
     justify-content: space-between;
@@ -46,8 +45,6 @@ body {
 }
 .nav-menu a:hover, .nav-menu a.active-link { color: var(--brand-primary); }
 .mobile-hamburger { display: none; background: none; border: none; font-size: 20px; cursor: pointer; }
-
-/* --- Fixed Hero Area (Background Image Issue Resolved) --- */
 .hero-viewport {
     background-image: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.85)), 
                       url('bg.jpg');
@@ -82,7 +79,6 @@ body {
 .btn-secondary-dark { background: transparent; color: #ffffff; border: 2px solid #ffffff; padding: 12px 26px; border-radius: 30px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
 .btn-secondary-dark:hover { background: #ffffff; color: #0f172a; }
 
-/* Glassmorphic Form Container */
 .hero-interactive-form {
     flex: 0.9;
     background: rgba(255, 255, 255, 0.1);
@@ -110,7 +106,6 @@ body {
 .secure-tag { display: block; text-align: center; font-size: 13px; color: #94a3b8; margin-top: 15px; }
 .secure-tag a { color: #fff; }
 
-/* --- Split Feature Layout --- */
 .performance-split { padding: 90px 6%; background: #f8fafc; }
 .bg-white { background: #ffffff; }
 
@@ -128,7 +123,6 @@ body {
 .btn-action-light { background: transparent; color: var(--brand-primary); border: 2px solid var(--brand-primary); padding: 12px 26px; border-radius: 30px; font-weight: 600; cursor: pointer; transition: all 0.2s; }
 .btn-action-light:hover { background: var(--brand-primary); color: #fff; }
 
-/* --- 4-Card Grid Section --- */
 .strategy-grid-section { padding: 100px 6%; background: #f1f5f9; }
 .center-heading-block { text-align: center; max-width: 700px; margin: 0 auto 50px auto; }
 .center-heading-block h2 { font-size: 32px; font-weight: 700; margin-bottom: 15px; }
@@ -147,7 +141,6 @@ body {
 .premium-card h4 { font-size: 18px; margin-bottom: 10px; }
 .premium-card p { color: var(--text-secondary); font-size: 14px; }
 
-/* --- Responsive Media Queries --- */
 @media (max-width: 1024px) {
     .hero-wrapper, .split-wrapper, .reverse-row { flex-direction: column; text-align: center; }
     .hero-cta-block h1 { font-size: 36px; }
